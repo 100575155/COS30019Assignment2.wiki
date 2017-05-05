@@ -1,6 +1,5 @@
 Jobs to do:  
-Week 1:  
-
+Week 1:
 Main
 * Sanitising inputs - Lauchie 
 * I/O - Anthony 
